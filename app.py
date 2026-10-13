@@ -2,6 +2,10 @@
 Calc Pro — Engineering Edition
 Advanced Calculator built with Python + Streamlit
 Covers: Scientific, Unit Conversion, Matrix Operations, Statistics, Equation Solver
+
+To Run: cd "C:\Users\Amey deshpande\.gemini\antigravity-ide\scratch\PPScalc"
+.\.venv\Scripts\python.exe -m streamlit run app.py
+
 """
 
 import streamlit as st
